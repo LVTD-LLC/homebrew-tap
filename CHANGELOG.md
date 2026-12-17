@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-17
+
+- Align the install guide with the current formula catalog.
+
 ## 2026-11-20
 
 - Update nitpick to v0.3.3. The formula test checks that a one-token context budget preserves the patch for a new file.
